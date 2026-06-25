@@ -1,0 +1,15 @@
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.csproj.AssemblyReference.cache
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.AssemblyInfoInputs.cache
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.AssemblyInfo.cs
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.csproj.CoreCompileInputs.cache
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\bin\Debug\net9.0\PRN232.GradingEngine.Application.deps.json
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\bin\Debug\net9.0\PRN232.GradingEngine.Application.dll
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\bin\Debug\net9.0\PRN232.GradingEngine.Application.pdb
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\bin\Debug\net9.0\PRN232.Domain.dll
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\bin\Debug\net9.0\PRN232.Domain.pdb
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.G.EF68B604.Up2Date
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.dll
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\refint\PRN232.GradingEngine.Application.dll
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\PRN232.GradingEngine.Application.pdb
+F:\PRN_Folder\PRN232\Team_Project\grading-engine\PRN232.GradingEngine.Application\obj\Debug\net9.0\ref\PRN232.GradingEngine.Application.dll

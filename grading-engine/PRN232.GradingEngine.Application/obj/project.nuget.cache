@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "sN11uMMFqII=",
+  "success": true,
+  "projectFilePath": "F:\\PRN_Folder\\PRN232\\Team_Project\\grading-engine\\PRN232.GradingEngine.Application\\PRN232.GradingEngine.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\bin\Debug\net9.0\PRN232.Domain.deps.json
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\bin\Debug\net9.0\PRN232.Domain.dll
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\bin\Debug\net9.0\PRN232.Domain.pdb
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.AssemblyInfoInputs.cache
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.AssemblyInfo.cs
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.csproj.CoreCompileInputs.cache
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.dll
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\refint\PRN232.Domain.dll
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\PRN232.Domain.pdb
+F:\PRN_Folder\PRN232\Team_Project\shared\PRN232.Domain\obj\Debug\net9.0\ref\PRN232.Domain.dll
